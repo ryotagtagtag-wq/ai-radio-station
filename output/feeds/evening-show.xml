@@ -7,16 +7,16 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ja-JP</language>
-    <lastBuildDate>Wed, 09 Dec 2026 03:05:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:57:49 +0000</lastBuildDate>
     <itunes:author>AI パーソナルラジオ局</itunes:author>
     <itunes:category text="ニュース"/>
     <itunes:explicit>no</itunes:explicit>
     <item>
       <title>2026年12月09日 イブニングAIラジオ</title>
       <description>イブニングAIラジオ の本日放送分です。</description>
-      <guid isPermaLink="false">20261209-030509-evening-show</guid>
-      <enclosure url="./audio/evening-show/20261209-030509-evening-show.mp3" length="0" type="audio/mpeg"/>
-      <pubDate>Wed, 09 Dec 2026 03:05:09 +0000</pubDate>
+      <guid isPermaLink="false">20261209-215747-evening-show</guid>
+      <enclosure url="./audio/evening-show/20261209-215747-evening-show.mp3" length="0" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 21:57:47 +0000</pubDate>
       <itunes:duration>10</itunes:duration>
       <itunes:explicit>no</itunes:explicit>
     </item>
