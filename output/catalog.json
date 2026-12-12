@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T00:05:22.453682+00:00",
+  "updated_at": "2026-12-12T09:00:39.646094+00:00",
   "base_path": "./",
   "shows": [
     {
@@ -9,10 +9,10 @@
       "feed_url": "./feeds/morning-show.xml",
       "episodes": [
         {
-          "episode_id": "20261212-000518-morning-show",
+          "episode_id": "20261212-090034-morning-show",
           "title": "2026年12月12日 モーニングAIラジオ",
-          "audio_url": "audio/morning-show/20261212-000518-morning-show.mp3",
-          "published_at": "Sat, 12 Dec 2026 00:05:18 GMT",
+          "audio_url": "audio/morning-show/20261212-090034-morning-show.mp3",
+          "published_at": "Sat, 12 Dec 2026 09:00:34 GMT",
           "duration_sec": 10,
           "summary": "モーニングAIラジオ の本日放送分です。",
           "script": [
@@ -76,10 +76,10 @@
       "feed_url": "./feeds/evening-show.xml",
       "episodes": [
         {
-          "episode_id": "20261212-000521-evening-show",
+          "episode_id": "20261212-090037-evening-show",
           "title": "2026年12月12日 イブニングAIラジオ",
-          "audio_url": "audio/evening-show/20261212-000521-evening-show.mp3",
-          "published_at": "Sat, 12 Dec 2026 00:05:21 GMT",
+          "audio_url": "audio/evening-show/20261212-090037-evening-show.mp3",
+          "published_at": "Sat, 12 Dec 2026 09:00:37 GMT",
           "duration_sec": 10,
           "summary": "イブニングAIラジオ の本日放送分です。",
           "script": [
