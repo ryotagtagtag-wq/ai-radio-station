@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T15:31:48.599305+00:00",
+  "updated_at": "2027-01-01T23:02:18.565988+00:00",
   "base_path": "./",
   "shows": [
     {
@@ -9,10 +9,10 @@
       "feed_url": "./feeds/morning-show.xml",
       "episodes": [
         {
-          "episode_id": "20270101-153142-morning-show",
+          "episode_id": "20270101-230210-morning-show",
           "title": "2027年01月01日 モーニングAIラジオ",
-          "audio_url": "audio/morning-show/20270101-153142-morning-show.mp3",
-          "published_at": "Fri, 01 Jan 2027 15:31:42 GMT",
+          "audio_url": "audio/morning-show/20270101-230210-morning-show.mp3",
+          "published_at": "Fri, 01 Jan 2027 23:02:10 GMT",
           "duration_sec": 10,
           "summary": "モーニングAIラジオ の本日放送分です。",
           "script": [
@@ -76,10 +76,10 @@
       "feed_url": "./feeds/evening-show.xml",
       "episodes": [
         {
-          "episode_id": "20270101-153145-evening-show",
+          "episode_id": "20270101-230215-evening-show",
           "title": "2027年01月01日 イブニングAIラジオ",
-          "audio_url": "audio/evening-show/20270101-153145-evening-show.mp3",
-          "published_at": "Fri, 01 Jan 2027 15:31:45 GMT",
+          "audio_url": "audio/evening-show/20270101-230215-evening-show.mp3",
+          "published_at": "Fri, 01 Jan 2027 23:02:15 GMT",
           "duration_sec": 10,
           "summary": "イブニングAIラジオ の本日放送分です。",
           "script": [
